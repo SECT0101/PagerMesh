@@ -16,6 +16,12 @@ Sister project: [PagerTAK](https://github.com/SECT0101/PagerTAK) puts the Pager 
 
 ---
 
+## On the TAK map
+
+<p align="center"><img src="docs/atak-pagermesh.jpg" width="49%" alt="ATAK: PagerMesh mesh nodes on the map with a node chat in GeoChat (demo data)"> <img src="docs/wintak-pagermesh.jpg" width="49%" alt="WinTAK: the same mesh nodes and the node chat (demo data)"></p>
+
+ATAK (left) and WinTAK (right): Meshtastic nodes from PagerMesh as team markers, and mesh chat in GeoChat. Real ATAK and WinTAK with demo data.
+
 ## Payloads
 
 | Payload | Category | Description |
